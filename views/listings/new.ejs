@@ -1,0 +1,86 @@
+<% layout("/layouts/boilerplate") %>
+    <div class="row">
+        <div class="col-8 offset-2">
+
+            <body>
+                <br>
+                <h3>Create a new Listing</h3>
+                <br>
+                <Form method="POST" action="/listings" novalidate class="needs-validation" data-bs-validate
+                    enctype="multipart/form-data">
+                    <div class="mb-3">
+                        <label for="title" class="form-label ">Title</label>
+                        <input name="listing[title]" placeholder="Enter title" type="text" class="form-control"
+                            required>
+                        <div class="valid-feedback">
+                            Looks good!
+                        </div>
+                        <div class="invalid-feedback">
+                            Please enter a listing title.
+                        </div>
+
+                    </div>
+                    <div class="mb-3">
+                        <label for="description" class="form-label">Description</label>
+                        <textarea name="listing[description]" class="form-control" required></textarea>
+                        <div class="invalid-feedback">
+                            Please enter Description!.
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="image" class="form-label">Upload Image</label>
+                        <input name="listing[image]" type="file" class="form-control" required>
+
+                    </div>
+
+
+                    <div class="mb-3 col-md-4">
+                        <label for="price " class="form-label">Enter price</label>
+                        <input name="listing[price]" placeholder="Enter price" type="number" min="0" class="form-control"
+                            required>
+                        <div class="invalid-feedback">Enter Price!</div>
+                    </div>
+
+                    <div class="mb-3 col-md-4 col-2 dropdown-menu" style="height:4rem;">
+                        <label for="category" class="form-label">Select Category</label>
+
+                        <select name="listing[category]" id="category" class="form-select dropdown-menu" required>
+                            <option value="" selected disabled>Choose a category</option>
+                            <option value="Rooms">Rooms</option>
+                            <option value="Mountains">Mountains</option>
+                            <option value="Castles & Palaces">Castles & Palaces</option>
+                            <option value="Hill Stations">Hill Stations</option>
+                            <option value="Camping">Camping</option>
+                            <option value="Beaches">Beaches</option>
+                            <option value="Farms">Farms</option>
+                            <option value="Iconic Cities">Iconic Cities</option>
+                            <option value="Heritage Sites">Heritage Sites</option>
+                            <option value="Resorts">Resorts</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3 col-md-8">
+                        <label for="country" class="form-label">Country</label>
+                        <input name="listing[country]" placeholder="Enter country" type="text" class="form-control"
+                            required>
+                        <div class="valid-feedback">
+                            Looks good!
+                        </div>
+                        <div class="invalid-feedback">Enter Valid Country!</div>
+
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label for="location" class="form-label">location</label>
+                        <input name="listing[location]" placeholder="Enter location" type="text" class="form-control"
+                            required>
+                        <div class="invalid-feedback">Enter Location!</div>
+                    </div>
+                    <button class="btn btn-dark add-btn">Add</button> <br><br>
+                </Form>
+
+            </body>
+        </div>
+    </div>

@@ -1,0 +1,138 @@
+body{
+   font-family: "Plus Jakarta Sans",sans-serif !important;
+   /* background-color: white; */
+   display: flex;
+    /* margin-right: 2rem;
+   margin-left: 3rem !important; */
+   
+   flex-direction: column;
+   min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+.navbar{
+    height:5rem;
+   
+    background-color: white;
+}
+/* footer */
+.fa-airbnb{
+    color: #fe424d !important;
+    font-size: 2rem;
+}
+.nav-link{
+    color: #222222 !important;
+}
+.f-info-socials,
+.f-info-links,
+.f-info-brand{
+    width: 100; 
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.f-info-socials i{
+    font-size: 1.2rem;
+    margin-right:1rem ;
+}
+.fa-brands{
+    color: #222222;
+}
+.f-info-socials{
+    color: white;
+    width: 100%;
+}
+.f-info-brand{
+    color: #222222;
+}
+.f-info-links {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    width: 100%;
+}
+.f-info-links a{
+    text-decoration: none;
+    color: #222222;
+
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+.f-info{
+    background-color: #ebebeb;
+    text-align: center;
+    height: 8rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+
+}
+
+/* Cards */
+.listing-card{
+    border: none !important;
+    margin-bottom: 1rem;
+    
+    
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100%;
+    object-fit: cover !important;
+}
+.card-body{
+    padding: 0 !important;
+}
+.card-text{
+   font-weight: 400 !important; 
+}
+.listing-link{
+    text-decoration: none;
+    width: 18rem !important;
+}
+.listing-link a:hover{
+    text-decoration: underline;
+
+}
+/* card-effect */
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+.add-btn,
+.edit-btn{
+    background-color: #fe424d !important;
+    margin-bottom: 1rem;
+}
+/* show page */
+.show-img{
+    height: 35vh;
+}
+.btns{
+    display: flex;
+}
+.show-card{
+    padding-left:0;
+    padding-right: 0;
+
+}
+/* alert */
+.alert svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* map */
+
+#map { 
+    height: 400px;
+    width: 80vh;
+ }
